@@ -1,0 +1,22 @@
+{
+    "ikan@gmail.com": {
+        "password_hash": "$2b$12$OsaXO8baHDNHO5n.5vXc9u8M.fXCmsMI9JNnQNkS87Blss8rEiHra",
+        "username_key": "hari"
+    },
+    "fish@gmail.com": {
+        "password_hash": "$2b$12$sk4u2Y9DK.ptAl8DwY2y6.MQripXacAP5fXCpSV7h1/NwPWMi0aUq",
+        "username_key": "haro"
+    },
+    "dish@gmail.com": {
+        "password_hash": "$2b$12$hXu6Mv3eB4LLYfGAnoAEUOwVELxVpmaxLetI2uitQI1A8r/OsXT4S",
+        "username_key": "hari"
+    },
+    "fishdish@gmail.com": {
+        "password_hash": "$2b$12$iyZini781eBqWIhcw909A.xLsYEg7SAlDyEkKHMN1p2/aOD9KEO3O",
+        "username_key": "harry"
+    },
+    "dishfish@gmail.com": {
+        "password_hash": "$2b$12$xCvj8g.DrXE2ONt6PfoAneGtQy7Dnwb3EfFL9FC.fyFgiyyR50KYS",
+        "username_key": "harry San"
+    }
+}
